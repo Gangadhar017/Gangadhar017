@@ -3,13 +3,13 @@
   <img src="assets/banner-light.png" width="100%" alt="Gangadhar Singh. Cloud, DevOps and AI systems. I ship systems, watch them run, and write down exactly where they break.">
 </picture>
 
-**Cloud, DevOps and AI systems.** I am a final-year B.Tech student (Computer Science, Cloud Computing) at GLA University and President of its Cloud Club. I build things, deploy them and keep them running. Ten of my projects are live right now, and every one below links to the running app and to its source.
+**Cloud, DevOps and AI systems.** I am a final-year B.Tech student (Computer Science, Cloud Computing) at GLA University and President of its Cloud Club. I build things, deploy them and keep them running. Eleven of my projects are live right now, and every one below links to the running app and to its source.
 
 [**Portfolio**](http://gangadharsingh.me/) &nbsp;·&nbsp; [Résumé](http://gangadharsingh.me/resume/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/gangadhar17) &nbsp;·&nbsp; [LeetCode](https://leetcode.com/u/Gangadhar_cs23/) &nbsp;·&nbsp; [Codeforces](https://codeforces.com/profile/gangadhar_017) &nbsp;·&nbsp; [Email](mailto:gangadhar000017@gmail.com)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.png">
-  <img src="assets/stats-light.png" width="100%" alt="10 projects live right now. 9 cloud certifications from four vendors. 554 LeetCode problems solved. LeetCode contest rating 1726, top 12.4%.">
+  <img src="assets/stats-light.png" width="100%" alt="11 projects live right now. 9 cloud certifications from four vendors. 554 LeetCode problems solved. LeetCode contest rating 1726, top 12.4%.">
 </picture>
 
 ## Selected work
@@ -68,13 +68,28 @@
       <p><a href="https://leaveguarai.vercel.app/"><b>Live</b></a> &nbsp;·&nbsp; <a href="https://github.com/Gangadhar017/LeaveGuard-AI">Source</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://gangadhar017.github.io/Balcony-Movie-Streaming/"><img src="assets/balcony.webp" width="100%" alt="Balcony home page: the featured film His Girl Friday with a Resume button, above a Continue watching row"></a>
+      <h3>Balcony</h3>
+      <p>A streaming app where everything on screen actually plays: 52 films and 8 shows that are public domain or openly licensed, streamed from the Internet Archive. Profiles, a list, and a player that resumes and rolls on to the next episode. 28 tests.</p>
+      <p><sub>React 19 · TanStack Query · Tailwind CSS 4 · Express 5 · SQLite</sub></p>
+      <p><a href="https://gangadhar017.github.io/Balcony-Movie-Streaming/"><b>Live</b></a> &nbsp;·&nbsp; <a href="https://github.com/Gangadhar017/Balcony-Movie-Streaming">Source</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://tag-coding-platform1.onrender.com/"><img src="assets/tag.webp" width="100%" alt="TAG home screen with entry points for the problem set, discussions, joining an interview and hosting an interview"></a>
+      <h3>TAG Coding Platform</h3>
+      <p>A code judge and a live interview room in one. Practise problems with a real compile-and-judge loop, or open a room with a shared editor, audio and video over WebRTC, synced test cases and a shared timer.</p>
+      <p><sub>React · Node.js · MongoDB · Socket.IO · WebRTC · Docker</sub></p>
+      <p><a href="https://tag-coding-platform1.onrender.com/"><b>Live</b></a> &nbsp;·&nbsp; <a href="https://github.com/Gangadhar017/TAG-CODING-PLATFORM">Source</a></p>
+    </td>
+  </tr>
 </table>
 
 ### Also live
 
 | Project | What it is | Built with | |
 |---|---|---|---|
-| **TAG Coding Platform** | A code judge and a live interview room: shared editor, audio and video, synced test cases | React, Node.js, MongoDB, Socket.IO, WebRTC, Docker | [Live](https://tag-coding-platform1.onrender.com/) · [Source](https://github.com/Gangadhar017/TAG-CODING-PLATFORM) |
 | **Zenith PM** | Project management with live Kanban boards, shared cursors and Gemini tools | Next.js 15, Express, Prisma, PostgreSQL, Socket.io | [Live](https://zenith-project-management.vercel.app/) · [Source](https://github.com/Gangadhar017/Zenith-Project-Management) |
 | **NebulaStream** | Video transcoding driven by a queue and an FFmpeg worker, with progress streamed to the page | React, Express, BullMQ, Redis, MongoDB, FFmpeg | [Live](https://nebulastream-alpha.vercel.app/) · [Source](https://github.com/Gangadhar017/NebulaStream-video-processing-system) |
 | **SatQuery AI** | Plain-language questions over satellite imagery, for a Smart India Hackathon problem statement from ISRO / SAC | React 19, Leaflet, FastAPI, rasterio | [Live](https://gangadhar017.github.io/Lunar_circle/) · [Source](https://github.com/Gangadhar017/Lunar_circle) |
