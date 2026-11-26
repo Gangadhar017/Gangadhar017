@@ -5,7 +5,7 @@
 
 **Cloud, DevOps and AI systems.** I am a final-year B.Tech student (Computer Science, Cloud Computing) at GLA University and President of its Cloud Club. I build things, deploy them and keep them running. Eleven of my projects are live right now, and every one below links to the running app and to its source.
 
-[**Portfolio**](http://gangadharsingh.me/) &nbsp;·&nbsp; [Résumé](http://gangadharsingh.me/resume/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/gangadhar17) &nbsp;·&nbsp; [LeetCode](https://leetcode.com/u/Gangadhar_cs23/) &nbsp;·&nbsp; [Codeforces](https://codeforces.com/profile/gangadhar_017) &nbsp;·&nbsp; [Email](mailto:gangadhar000017@gmail.com)
+[**Portfolio**](https://gangadharsingh.me/) &nbsp;·&nbsp; [Résumé](https://gangadharsingh.me/resume/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/gangadhar17) &nbsp;·&nbsp; [LeetCode](https://leetcode.com/u/Gangadhar_cs23/) &nbsp;·&nbsp; [Codeforces](https://codeforces.com/profile/gangadhar_017) &nbsp;·&nbsp; [Email](mailto:gangadhar000017@gmail.com)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.png">
@@ -125,4 +125,4 @@ Services on Render's free tier sleep when idle, so the first load can take up to
 
 Outside the code I run workshops: more than 300 students so far, on cloud, DevOps and containers.
 
-<sub>The full picture, with live status checks for every deployment, is at <a href="http://gangadharsingh.me/">gangadharsingh.me</a>.</sub>
+<sub>The full picture, with live status checks for every deployment, is at <a href="https://gangadharsingh.me/">gangadharsingh.me</a>.</sub>
